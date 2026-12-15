@@ -14,6 +14,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - *Fixed (for any bug fixes)*
 - *Security (in case of vulnerabilities)*
 
+## [4.2.0] - 2026-12-15
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25238459.svg)](https://doi.org/10.5281/zenodo.25238459)
+
+### Added
+
+* Support getting controlled vocabularies via URNs ([#302](https://github.com/cessda/cessda.cmv.core/issues/302))
+
 ## [4.1.0] - 2026-06-05
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20523167.svg)](https://doi.org/10.5281/zenodo.20523167)
@@ -22,7 +30,7 @@ The main feature is a new method, `splitListRecordsResponse()`, which takes an X
 
 ### Added
 
-* Added support for validating OAI-PMH ListRecord responses ([#261](https://github.com/cessda/cessda.cmv.core/issues/261)
+* Added support for validating OAI-PMH ListRecord responses ([#261](https://github.com/cessda/cessda.cmv.core/issues/261))
 * Added documentation to `XMLDocument` methods
 
 ### Fixed
@@ -276,6 +284,7 @@ Applications must provide their own SLF4J implementation for logging to work pro
 - Added badges to README
   ([#53](https://github.com/cessda/cessda.cmv.core/issues/53))
 
+[4.2.0]: https://github.com/cessda/cessda.cmv.core/releases/tag/4.2.0
 [4.1.0]: https://github.com/cessda/cessda.cmv.core/releases/tag/4.1.0
 [4.0.0]: https://github.com/cessda/cessda.cmv.core/releases/tag/4.0.0
 [3.0.0]: https://github.com/cessda/cessda.cmv.core/releases/tag/3.0.0
